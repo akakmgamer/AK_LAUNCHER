@@ -5,7 +5,7 @@ let currentVideo = null;
 async function fetchReels() {
   try {
     const response = await fetch("https://api.pexels.com/videos/popular?per_page=5", {
-      headers: { Authorization: "YOUR_PEXELS_API_KEY" }  // replace with your own free API key
+      headers: { Authorization: "krJitFvkAZGd7vuhD3XETtSVAu90RxBPHzjOrrSRDxzsWYSsIT10nkWL" }  // replace with your own free API key
     });
     const data = await response.json();
     const videos = data.videos.map((v, i) => ({
@@ -94,3 +94,4 @@ function enableLikes() {
 }
 
 window.addEventListener("load", fetchReels);
+
